@@ -3,7 +3,7 @@
 
 ---
 
-## 🤔 About Me
+## About Me
 - 💻 I **love full stack**… but let’s be honest, **CSS still feels like black magic** 🪄  
 - ☕ Backend > Frontend (fight me) — currently falling in love with **Java & Spring Boot** because, well, *Java isn’t going anywhere*.  
 - 🎾 When not coding, I’m either watching/playing **tennis** or cracking **bad jokes**.  
